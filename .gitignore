@@ -45,3 +45,11 @@ ENV/
 Thumbs.db
 desktop.ini
 scratch/
+# Generated vector database
+vector_store/
+
+# Local stylesheet backup
+styles/style_old_purple_backup.css
+
+# Local health knowledge-base documents
+data/knowledge_base/**/*.pdf
