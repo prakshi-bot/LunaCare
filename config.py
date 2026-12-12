@@ -97,7 +97,14 @@ SIMILARITY_DISTANCE_THRESHOLD = float(os.getenv("SIMILARITY_DISTANCE_THRESHOLD",
 MEMORY_WINDOW = int(os.getenv("MEMORY_WINDOW", "8"))
 
 # ==========================================
-# 5. Suggested Starter Questions
+# 5. Menstrual Cycle Calculator Configuration
+# ==========================================
+DEFAULT_CYCLE_LENGTH = int(os.getenv("DEFAULT_CYCLE_LENGTH", "28"))
+MIN_CYCLE_LENGTH = int(os.getenv("MIN_CYCLE_LENGTH", "20"))
+MAX_CYCLE_LENGTH = int(os.getenv("MAX_CYCLE_LENGTH", "45"))
+
+# ==========================================
+# 6. Suggested Starter Questions
 # ==========================================
 SUGGESTED_QUESTIONS = [
     "What causes menstrual cramps?",
@@ -108,7 +115,7 @@ SUGGESTED_QUESTIONS = [
 ]
 
 # ==========================================
-# 6. Curated Health Topic Definitions
+# 7. Curated Health Topic Definitions
 # ==========================================
 HEALTH_TOPICS = [
     {
